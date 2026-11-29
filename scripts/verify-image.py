@@ -17,8 +17,8 @@ assert torch.version.cuda == '13.0', torch.version.cuda
 for package, expected in {
     'torchvision': '0.25.0+cu130',
     'torchaudio': '2.10.0+cu130',
-    'comfyui-frontend-package': '1.57.4',
-    'comfy-kitchen': '0.2.40',
+    'comfyui-frontend-package': '1.59.6',
+    'comfy-kitchen': '0.2.41',
     'comfy-aimdo': '0.6.0',
 }.items():
     assert importlib.metadata.version(package) == expected, package
@@ -76,8 +76,8 @@ with tempfile.TemporaryDirectory(prefix='h3-image-check-') as tmp:
             assert 'h3-workspace-path-check.safetensors' in names, names
             with urllib.request.urlopen('http://127.0.0.1:18188/system_stats', timeout=5) as response:
                 stats = json.load(response)
-            assert stats['system']['comfyui_version'] == '0.43.0', stats
-            print('PASS: ComfyUI 0.43.0 CPU server, H3 nodes, baked base-directory and RAM/workspace model discovery; CUDA stack and startup script unchanged.', flush=True)
+            assert stats['system']['comfyui_version'] == '0.46.0', stats
+            print('PASS: ComfyUI 0.46.0 CPU server, H3 nodes, baked base-directory and RAM/workspace model discovery; CUDA stack and startup script unchanged.', flush=True)
         except BaseException:
             output.flush()
             print(log.read_text(), flush=True)

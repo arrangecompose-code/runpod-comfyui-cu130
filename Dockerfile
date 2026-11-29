@@ -3,7 +3,7 @@
 # v0.35.0 application layer underneath the replacement application.
 FROM runpod/comfyui@sha256:bad26aad809a442a0d2674827d58c03f95686d0ea6d0d0e0cbebacd787488797
 
-ARG COMFYUI_VERSION=v0.43.0
+ARG COMFYUI_VERSION=v0.46.0
 
 USER root
 
